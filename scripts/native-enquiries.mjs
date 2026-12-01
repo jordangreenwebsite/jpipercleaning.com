@@ -17,7 +17,33 @@ for(const path of inputs){
  const forms=c.match(/<form\b[^>]*action="https:\/\/formspree\.io\/f\/xdengqpe"[^>]*>[\s\S]*?<\/form>/gi)||[];
  if(!forms.length)throw Error('Unrecognised form in '+path);
  c=c.replace(/<form\b[^>]*action="https:\/\/formspree\.io\/f\/xdengqpe"[^>]*>[\s\S]*?<\/form>/gi,m=>{
-   const updated=m.replace(previous,endpoint);
+   const quote=/\bid="jpq-form"/.test(m.slice(0,m.indexOf('>')));
+   let updated=m.replace(previous,endpoint);
+   // Keep only the essential contact fields required; the estimator still
+   // needs its existing property inputs. Apply to every legacy form converted.
+   const optional=quote?['phone']:['phone','property_type','service','location'];
+   const optionalIds=new Set();
+   updated=updated.replace(/<(?:input|select|textarea)\b[^>]*>/gi,tag=>{
+     const name=tag.match(/\bname="([^"]+)"/i)?.[1];
+     if(!optional.includes(name))return tag;
+     const id=tag.match(/\bid="([^"]+)"/i)?.[1];
+     if(id)optionalIds.add(id);
+     return tag.replace(/\s+required(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+))?(?=\s|\/?>)/gi,'');
+   });
+   updated=updated.replace(/<label\b[^>]*>[\s\S]*?<\/label>/gi,label=>{
+     const id=label.match(/\bfor="([^"]+)"/i)?.[1];
+     if(!optionalIds.has(id))return label;
+     return label.replace(/\s*\*\s*(?=<\/label>)/,' (optional)');
+   });
+   if(!quote){
+     updated=updated.replace(/Tell Us About the Property or Contract \*/gi,'How can we help? *');
+     updated=updated.replace(/placeholder="Tell us about the property, number of buildings or courts, approximate size, services required, current cleaning arrangements and anything else that may help\.\.\."/gi,'placeholder="Tell us what you need help with, or ask us a question."');
+     updated=updated.replace(/(class="jp-contact-form__button"[^>]*>\s*)Request a tailored quote(\s*<\/button>)/gi,'$1Send enquiry$2');
+   }
+   const required=[...updated.matchAll(/<(?:input|textarea|select)\b[^>]*\brequired\b[^>]*>/gi)].map(x=>x[0].match(/\bname="([^"]+)"/i)?.[1]).sort();
+   const expected=(quote?['postcode','property_type','storeys','name','email']:['name','email','message']).sort();
+   if(JSON.stringify(required)!==JSON.stringify(expected))throw Error('Unexpected required fields in '+path+': '+required.join(', '));
+   console.log(quote?'Quote required fields:':'Contact required fields:',required.join(', '));
    const submit=/<button\b[^>]*type=["']submit["'][^>]*>/i;
    return submit.test(updated)?updated.replace(submit,match=>widget+match):updated.replace('</form>',widget+'</form>');
  });
