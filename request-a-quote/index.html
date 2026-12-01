@@ -1174,9 +1174,10 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     }
   }
 </style><style>
-.jpc-quote-shell{background:#f4f3ee;color:#242b25;padding:clamp(24px,5vw,72px) clamp(16px,4vw,56px);scroll-margin-top:110px}
+.jpc-quote-shell{--jpc-header-height:240px;background:#f4f3ee;color:#242b25;padding:calc(var(--jpc-header-height) + 25px) clamp(16px,4vw,56px) clamp(24px,5vw,72px);scroll-margin-top:calc(var(--jpc-header-height) + 25px)}
+@media(max-width:767px){.jpc-quote-shell{--jpc-header-height:150px}}
 .jpc-quote-layout{max-width:1320px;margin:auto;display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);align-items:start}
-.jpc-quote-aside{position:sticky;top:120px;min-width:0;color:#27332b}
+.jpc-quote-aside{position:sticky;top:calc(var(--jpc-header-height) + 25px);min-width:0;color:#27332b}
 .jpc-quote-aside h1{font-size:clamp(36px,4vw,64px);line-height:1.06;margin:12px 0 20px;letter-spacing:-.025em;color:inherit}
 .jpc-quote-aside p{line-height:1.65;margin:0 0 18px}.jpc-quote-kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
 .jpc-quote-aside img{width:100%;max-height:235px;object-fit:cover;border-radius:12px;margin-top:12px}
@@ -2033,7 +2034,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
   </form>
 
-</div></div><p class="jpc-quote-credit">Website by <a href="https://uktradewebsites.co.uk/" target="_blank" rel="noopener">UK Trade Websites</a><br>Calculator technology by <a href="https://windowcleaningcalculator.co.uk/" target="_blank" rel="noopener">Window Cleaning Calculator</a>.</p></div></div></section><script>
+</div></div><p class="jpc-quote-credit">Website by <a href="https://uktradewebsites.co.uk/" target="_blank" rel="noopener">UK Trade Websites</a><br>Calculator technology by <a href="https://windowcleaningcalculator.co.uk/" target="_blank" rel="noopener">Window Cleaning Calculator</a>.</p></div></div></section><script>(function(){const header=document.querySelector("header.bde-header-builder-28-100"),shell=document.getElementById("quote");if(!header||!shell)return;function sync(){const height=header.offsetHeight;if(height>0)shell.style.setProperty("--jpc-header-height",Math.ceil(height)+"px");}sync();window.addEventListener("load",sync,{once:true});window.addEventListener("resize",sync,{passive:true});if(typeof ResizeObserver==="function"){const observer=new ResizeObserver(sync);observer.observe(header);}})();</script><script>
 (function () {
 
   /* =========================================================
