@@ -534,7 +534,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     
     
     <a class="breakdance-link breakdance-menu-link" href="https://jpipercleaning.com/request-a-quote/" target="_self" data-type="url">
-  Contact Us
+  Get a Quote
     </a>
 
 </li>
@@ -558,7 +558,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     
     
     
-    <a class="breakdance-link button-atom button-atom--primary bde-button__button" href="https://jpipercleaning.com/request-a-quote/" target="_blank" data-type="url">
+    <a class="breakdance-link button-atom button-atom--primary bde-button__button" href="/request-a-quote/?property=commercial&amp;site=leisure" target="_self" data-type="url">
 
     
         <span class="button-atom__text">Request a Quote</span>
@@ -1106,7 +1106,7 @@ Once agreed, you don't need to repeatedly arrange every visit.
     
     
     
-    <a class="breakdance-link button-atom button-atom--custom bde-button__button" href="https://jpipercleaning.com/request-a-quote/" target="_self" data-type="url">
+    <a class="breakdance-link button-atom button-atom--custom bde-button__button" href="/request-a-quote/?property=commercial&amp;site=leisure" target="_self" data-type="url">
 
     
         <span class="button-atom__text">Discuss a Maintenance Schedule</span>
@@ -1134,7 +1134,7 @@ Once agreed, you don't need to repeatedly arrange every visit.
     
     
     
-    <a class="breakdance-link button-atom button-atom--secondary bde-button__button" href="https://jpipercleaning.com/request-a-quote/" target="_self" data-type="url">
+    <a class="breakdance-link button-atom button-atom--secondary bde-button__button" href="/request-a-quote/?property=commercial&amp;site=leisure" target="_self" data-type="url">
 
     
         <span class="button-atom__text">Request a Quote</span>
@@ -1494,7 +1494,7 @@ Regular work continues according to the agreed programme.
     
     
     
-    <a class="breakdance-link button-atom button-atom--primary bde-button__button" href="https://jpipercleaning.com/request-a-quote/" target="_self" data-type="url">
+    <a class="breakdance-link button-atom button-atom--primary bde-button__button" href="/request-a-quote/?property=commercial&amp;site=leisure" target="_self" data-type="url">
 
     
         <span class="button-atom__text">Start Your Enquiry</span>
@@ -1592,7 +1592,7 @@ Our core commercial area includes Cirencester, Tetbury, Cricklade, Swindon and s
     
     
     
-    <a class="breakdance-link button-atom button-atom--primary bde-button__button" href="https://jpipercleaning.com/request-a-quote/" target="_self" data-type="url">
+    <a class="breakdance-link button-atom button-atom--primary bde-button__button" href="/request-a-quote/?property=commercial&amp;site=leisure" target="_self" data-type="url">
 
     
         <span class="button-atom__text">Check Your Location</span>
@@ -2126,642 +2126,7 @@ Sports clubs • Padel • Pools &amp; spas • Commercial maintenance
 
 
 </div>
-</div><div class="bde-code-block-278-261 bde-code-block">
-
-  <style>
-  .jp-contact-form {
-    width: 100%;
-    max-width: 950px;
-    margin: 0 auto;
-
-    /* 20% transparent white background */
-    background: rgba(255, 255, 255, 0.20);
-
-    /* If you want fully transparent instead, use:
-    background: transparent;
-    */
-
-    padding: 32px;
-    border-radius: 16px;
-  }
-
-  .jp-contact-form * {
-    box-sizing: border-box;
-  }
-
-  .jp-contact-form__header {
-    margin-bottom: 26px;
-  }
-
-  .jp-contact-form__header h2 {
-    margin: 0 0 10px;
-    font-size: clamp(28px, 4vw, 42px);
-    line-height: 1.15;
-  }
-
-  .jp-contact-form__header p {
-    margin: 0;
-    font-size: 16px;
-    line-height: 1.6;
-    opacity: 0.8;
-  }
-
-  .jp-contact-form__grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
-  }
-
-  .jp-contact-form__field {
-    display: flex;
-    flex-direction: column;
-    gap: 7px;
-  }
-
-  .jp-contact-form__field--full {
-    grid-column: 1 / -1;
-  }
-
-  .jp-contact-form label {
-    font-size: 14px;
-    font-weight: 600;
-  }
-
-  .jp-contact-form input,
-  .jp-contact-form select,
-  .jp-contact-form textarea {
-    width: 100%;
-    padding: 14px 16px;
-    border: 1px solid rgba(0, 0, 0, 0.18);
-    border-radius: 8px;
-    background: rgba(255, 255, 255, 0.92);
-    color: #222;
-    font-family: inherit;
-    font-size: 16px;
-    outline: none;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
-  }
-
-  .jp-contact-form input:focus,
-  .jp-contact-form select:focus,
-  .jp-contact-form textarea:focus {
-    border-color: rgba(0, 0, 0, 0.55);
-    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.06);
-  }
-
-  .jp-contact-form textarea {
-    min-height: 150px;
-    resize: vertical;
-  }
-
-  .jp-contact-form__button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 52px;
-    padding: 14px 30px;
-    border: 0;
-    border-radius: 8px;
-    background: #111;
-    color: #fff;
-    font-family: inherit;
-    font-size: 16px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: opacity 0.2s ease, transform 0.2s ease;
-  }
-
-  .jp-contact-form__button:hover {
-    opacity: 0.88;
-    transform: translateY(-1px);
-  }
-
-  .jp-contact-form__small {
-    margin: 12px 0 0;
-    font-size: 13px;
-    line-height: 1.5;
-    opacity: 0.65;
-  }
-
-  @media (max-width: 700px) {
-    .jp-contact-form {
-      padding: 22px 16px;
-    }
-
-    .jp-contact-form__grid {
-      grid-template-columns: 1fr;
-    }
-
-    .jp-contact-form__field--full {
-      grid-column: auto;
-    }
-
-    .jp-contact-form__button {
-      width: 100%;
-    }
-  }
-</style>
-
-<div class="jp-contact-form">
-
-  <div class="jp-contact-form__header">
-
-    <h2>Tell Us About Your Property</h2>
-
-    <p>
-      From private homes and estates to hotels, spas, padel venues,
-      residential developments and commercial sites, tell us what you need
-      and we'll recommend the right cleaning programme.
-    </p>
-
-  </div>
-
-  <form action="https://formspree.io/f/xdengqpe" method="POST">
-
-    <div class="jp-contact-form__grid">
-
-      <!-- NAME -->
-      <div class="jp-contact-form__field">
-        <label for="jp-name">Name *</label>
-
-        <input type="text" id="jp-name" name="name" autocomplete="name" required>
-      </div>
-
-      <!-- COMPANY -->
-      <div class="jp-contact-form__field">
-        <label for="jp-company">Company / Organisation</label>
-
-        <input type="text" id="jp-company" name="company" autocomplete="organization" placeholder="If applicable">
-      </div>
-
-      <!-- EMAIL -->
-      <div class="jp-contact-form__field">
-        <label for="jp-email">Email *</label>
-
-        <input type="email" id="jp-email" name="email" autocomplete="email" required>
-      </div>
-
-      <!-- PHONE -->
-      <div class="jp-contact-form__field">
-        <label for="jp-phone">Phone Number *</label>
-
-        <input type="tel" id="jp-phone" name="phone" autocomplete="tel" required>
-      </div>
-
-      <!-- PROPERTY TYPE -->
-      <div class="jp-contact-form__field">
-
-        <label for="jp-property-type">
-          Property / Business Type *
-        </label>
-
-        <select id="jp-property-type" name="property_type" required>
-
-          <option value="">
-            Please select
-          </option>
-
-          <optgroup label="Residential">
-
-            <option value="Private Home">
-              Private Home
-            </option>
-
-            <option value="Large Private Home">
-              Large Private Home
-            </option>
-
-            <option value="Country Home / Estate">
-              Country Home / Estate
-            </option>
-
-          </optgroup>
-
-          <optgroup label="Commercial &amp; Managed Property">
-
-            <option value="Padel Court / Padel Venue">
-              Padel Court / Padel Venue
-            </option>
-
-            <option value="Hotel / Spa">
-              Hotel / Spa
-            </option>
-
-            <option value="Leisure / Sports Facility">
-              Leisure / Sports Facility
-            </option>
-
-            <option value="Residential Development">
-              Residential Development
-            </option>
-
-            <option value="Retirement Development">
-              Retirement Development
-            </option>
-
-            <option value="Property Management Company">
-              Property Management Company
-            </option>
-
-            <option value="Retail / Shopfront">
-              Retail / Shopfront
-            </option>
-
-            <option value="Office / Business Premises">
-              Office / Business Premises
-            </option>
-
-            <option value="Pub / Restaurant / Venue">
-              Pub / Restaurant / Venue
-            </option>
-
-            <option value="School / Education">
-              School / Education
-            </option>
-
-            <option value="Other Commercial Property">
-              Other Commercial Property
-            </option>
-
-          </optgroup>
-
-          <option value="Other">
-            Other
-          </option>
-
-        </select>
-
-      </div>
-
-      <!-- SERVICE -->
-      <div class="jp-contact-form__field">
-
-        <label for="jp-service">
-          Main Service Required *
-        </label>
-
-        <select id="jp-service" name="service" required>
-
-          <option value="">
-            Please select
-          </option>
-
-          <option value="Window Cleaning">
-            Window Cleaning
-          </option>
-
-          <option value="Commercial Window Cleaning">
-            Commercial Window Cleaning
-          </option>
-
-          <option value="Padel Court Cleaning">
-            Padel Court Cleaning
-          </option>
-
-          <option value="Hotel / Spa Cleaning">
-            Hotel / Spa Cleaning
-          </option>
-
-          <option value="Gutter Cleaning">
-            Gutter Cleaning
-          </option>
-
-          <option value="Pressure Washing">
-            Pressure Washing
-          </option>
-
-          <option value="Patio / Natural Stone Cleaning">
-            Patio / Natural Stone Cleaning
-          </option>
-
-          <option value="Conservatory / Glass Roof Cleaning">
-            Conservatory / Glass Roof Cleaning
-          </option>
-
-          <option value="Solar Panel Cleaning">
-            Solar Panel Cleaning
-          </option>
-
-          <option value="Fascia / Soffit / Cladding Cleaning">
-            Fascia / Soffit / Cladding Cleaning
-          </option>
-
-          <option value="Multiple Exterior Services">
-            Multiple Exterior Services
-          </option>
-
-          <option value="Ongoing Maintenance Contract">
-            Ongoing Maintenance Contract
-          </option>
-
-          <option value="Other">
-            Other
-          </option>
-
-        </select>
-
-      </div>
-
-      <!-- LOCATION -->
-      <div class="jp-contact-form__field">
-
-        <label for="jp-location">
-          Town / Area *
-        </label>
-
-        <input type="text" id="jp-location" name="location" placeholder="e.g. Cirencester" required>
-
-      </div>
-
-      <!-- POSTCODE -->
-      <div class="jp-contact-form__field">
-
-        <label for="jp-postcode">
-          Postcode
-        </label>
-
-        <input type="text" id="jp-postcode" name="postcode" autocomplete="postal-code">
-
-      </div>
-
-      <!-- NUMBER OF SITES -->
-      <div class="jp-contact-form__field">
-
-        <label for="jp-sites">
-          Number of Properties / Sites
-        </label>
-
-        <select id="jp-sites" name="number_of_sites">
-
-          <option value="">
-            Please select
-          </option>
-
-          <option value="1">
-            1
-          </option>
-
-          <option value="2-5">
-            2–5
-          </option>
-
-          <option value="6-10">
-            6–10
-          </option>
-
-          <option value="11-25">
-            11–25
-          </option>
-
-          <option value="25+">
-            25+
-          </option>
-
-        </select>
-
-      </div>
-
-      <!-- FREQUENCY -->
-      <div class="jp-contact-form__field">
-
-        <label for="jp-frequency">
-          Preferred Cleaning Frequency
-        </label>
-
-        <select id="jp-frequency" name="frequency">
-
-          <option value="">
-            Please select
-          </option>
-
-          <option value="One-off">
-            One-off
-          </option>
-
-          <option value="Weekly">
-            Weekly
-          </option>
-
-          <option value="Fortnightly">
-            Fortnightly
-          </option>
-
-          <option value="Monthly">
-            Monthly
-          </option>
-
-          <option value="Every 6 Weeks">
-            Every 6 Weeks
-          </option>
-
-          <option value="Every 8 Weeks">
-            Every 8 Weeks
-          </option>
-
-          <option value="Quarterly">
-            Quarterly
-          </option>
-
-          <option value="Twice Yearly">
-            Twice Yearly
-          </option>
-
-          <option value="Annually">
-            Annually
-          </option>
-
-          <option value="Not Sure">
-            Not Sure – Please Recommend
-          </option>
-
-        </select>
-
-      </div>
-
-      <!-- MESSAGE -->
-      <div class="jp-contact-form__field jp-contact-form__field--full">
-
-        <label for="jp-message">
-          Tell Us About the Property or Contract *
-        </label>
-
-        <textarea id="jp-message" name="message" placeholder="Tell us about the property, number of buildings or courts, approximate size, services required, current cleaning arrangements and anything else that may help..." required></textarea>
-
-      </div>
-
-      <!-- AUTOMATIC SOURCE PAGE -->
-      <input type="hidden" name="source_page" id="jp-source-page">
-
-      <!-- AUTOMATIC PAGE TITLE -->
-      <input type="hidden" name="source_page_title" id="jp-source-title">
-
-      <!-- SUBMIT -->
-      <div class="jp-contact-form__field jp-contact-form__field--full">
-
-        <button type="submit" class="jp-contact-form__button">
-          Request a Quote
-        </button>
-
-        <p class="jp-contact-form__small">
-          Large residential projects, regular commercial cleaning,
-          padel venues, hotels, managed developments, multi-site contracts
-          and ongoing maintenance enquiries welcome.
-        </p>
-
-      </div>
-
-    </div>
-
-  </form>
-
-</div>
-
-<script>
-  document.addEventListener("DOMContentLoaded", function () {
-
-    const sourcePage =
-      document.getElementById("jp-source-page");
-
-    const sourceTitle =
-      document.getElementById("jp-source-title");
-
-    const serviceSelect =
-      document.getElementById("jp-service");
-
-    const propertySelect =
-      document.getElementById("jp-property-type");
-
-    if (sourcePage) {
-      sourcePage.value = window.location.href;
-    }
-
-    if (sourceTitle) {
-      sourceTitle.value = document.title;
-    }
-
-    /*
-      Automatically pre-select the service
-      depending on which page the form appears on.
-    */
-
-    const path =
-      window.location.pathname.toLowerCase();
-
-    if (serviceSelect) {
-
-      if (path.includes("padel")) {
-        serviceSelect.value = "Padel Court Cleaning";
-      }
-
-      else if (
-        path.includes("hotel") ||
-        path.includes("spa")
-      ) {
-        serviceSelect.value = "Hotel / Spa Cleaning";
-      }
-
-      else if (
-        path.includes("commercial-window")
-      ) {
-        serviceSelect.value = "Commercial Window Cleaning";
-      }
-
-      else if (
-        path.includes("gutter")
-      ) {
-        serviceSelect.value = "Gutter Cleaning";
-      }
-
-      else if (
-        path.includes("pressure")
-      ) {
-        serviceSelect.value = "Pressure Washing";
-      }
-
-      else if (
-        path.includes("patio") ||
-        path.includes("stone")
-      ) {
-        serviceSelect.value = "Patio / Natural Stone Cleaning";
-      }
-
-      else if (
-        path.includes("conservatory") ||
-        path.includes("glass-roof")
-      ) {
-        serviceSelect.value = "Conservatory / Glass Roof Cleaning";
-      }
-
-      else if (
-        path.includes("solar")
-      ) {
-        serviceSelect.value = "Solar Panel Cleaning";
-      }
-
-      else if (
-        path.includes("window")
-      ) {
-        serviceSelect.value = "Window Cleaning";
-      }
-
-      else if (
-        path.includes("maintenance")
-      ) {
-        serviceSelect.value = "Ongoing Maintenance Contract";
-      }
-
-    }
-
-    /*
-      Automatically pre-select property type
-      on specialist pages.
-    */
-
-    if (propertySelect) {
-
-      if (path.includes("padel")) {
-        propertySelect.value = "Padel Court / Padel Venue";
-      }
-
-      else if (
-        path.includes("hotel") ||
-        path.includes("spa")
-      ) {
-        propertySelect.value = "Hotel / Spa";
-      }
-
-      else if (
-        path.includes("retirement")
-      ) {
-        propertySelect.value = "Retirement Development";
-      }
-
-      else if (
-        path.includes("residential-development")
-      ) {
-        propertySelect.value = "Residential Development";
-      }
-
-      else if (
-        path.includes("property-management")
-      ) {
-        propertySelect.value = "Property Management Company";
-      }
-
-      else if (
-        path.includes("retail") ||
-        path.includes("shopfront")
-      ) {
-        propertySelect.value = "Retail / Shopfront";
-      }
-
-    }
-
-  });
-</script>
-
-
-</div>
+</div><div style="box-sizing:border-box;background:#f8f7f3;color:#26382c;border:1px solid #d6d9cf;border-radius:12px;padding:26px;width:100%;max-width:680px;margin:auto"><h3 style="color:inherit;margin:0 0 12px;font-size:clamp(24px,3vw,32px);line-height:1.2">Request a tailored quotation</h3><p style="margin:0 0 16px;line-height:1.6">Tell us about your property, cleaning requirements and preferred maintenance schedule.</p><a href="/request-a-quote/?property=commercial&amp;site=leisure" style="display:block;background:#26382c;color:white;text-align:center;border-radius:7px;padding:14px;font-weight:700;text-decoration:none">Start your commercial quote</a></div>
 </div></div></div>
 </section><section class="bde-section-27-100 bde-section">
               
@@ -2819,7 +2184,7 @@ J Piper Cleaning Services<br><br>Professional exterior cleaning for large homes,
     
     
     
-    <a class="breakdance-link button-atom button-atom--primary bde-button__button" href="https://jpipercleaning.com/request-a-quote/" target="_self" data-type="url">
+    <a class="breakdance-link button-atom button-atom--primary bde-button__button" href="/request-a-quote/?property=commercial&amp;site=leisure" target="_self" data-type="url">
 
     
         <span class="button-atom__text">Request a Quote</span>
@@ -3172,7 +2537,7 @@ J Piper
     
     
     
-    <a class="breakdance-link" href="https://jpipercleaning.com/request-a-quote/" target="_self" data-type="url">
+    <a class="breakdance-link" href="/request-a-quote/?property=commercial&amp;site=leisure" target="_self" data-type="url">
 
           Contact
               </a>
@@ -3289,7 +2654,7 @@ Tell us about your home, commercial property or portfolio and we’ll recommend 
     
     
     
-    <a class="breakdance-link button-atom button-atom--primary bde-button__button" href="https://jpipercleaning.com/request-a-quote/" target="_self" data-type="url">
+    <a class="breakdance-link button-atom button-atom--primary bde-button__button" href="/request-a-quote/?property=commercial&amp;site=leisure" target="_self" data-type="url">
 
     
         <span class="button-atom__text">Request a Site Survey</span>
